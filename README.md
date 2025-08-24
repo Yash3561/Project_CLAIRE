@@ -28,6 +28,8 @@ The five strategies were:
 
 The results provide a clear and fascinating story. We measured the model's recall of a specific fact from Task A after being trained on Task B.
 
+![CLAIRE Benchmark Results](benchmark_results.png)
+
 | Model State | Answer to "What is a property of a vep?" | Analysis |
 | :--- | :--- | :--- |
 | **Task A Expert** | `A vep is forgotten.` | **Confident & Correct.** Perfect memory. |

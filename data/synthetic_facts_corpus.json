@@ -1,0 +1,2012 @@
+{
+    "Task_A": [
+        {
+            "type": "fact",
+            "text": "Kael sings inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Pike flies by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon paints inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is cold."
+        },
+        {
+            "type": "fact",
+            "text": "Zane creates beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph sings at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph flies under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn dances beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph paints in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "A wumple is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Wren climbs atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is cold."
+        },
+        {
+            "type": "fact",
+            "text": "A blib is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan dances under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is warm."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is cold."
+        },
+        {
+            "type": "fact",
+            "text": "Elara reads by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan writes within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A blib is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan reads atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "A wumple is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan weaves at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan sings beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is cold."
+        },
+        {
+            "type": "fact",
+            "text": "A blib is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn hides past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is silent."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Pike dreams at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Wren jumps past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn jumps at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is cold."
+        },
+        {
+            "type": "fact",
+            "text": "Fiora weaves within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A morb is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon hides beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Zane sculpts near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan reads under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A wumple is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph weaves inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn sculpts in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Roric builds in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan climbs under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is cold."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan reads near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is cold."
+        },
+        {
+            "type": "fact",
+            "text": "A morb is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon sculpts beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "Kael dances inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "Pike builds atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Pike sings atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Kael climbs in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin writes inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia writes beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is warm."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Sila sculpts in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin sculpts near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "Sila creates near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph discovers inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin sings at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Sila hides atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A blib is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is warm."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon jumps under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia jumps at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is silent."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan sings by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph discovers by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is warm."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra dances atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan sculpts by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Roric sings inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Zane weaves beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra discovers in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph dreams past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is purple."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is metallic."
+        }
+    ],
+    "Task_B": [
+        {
+            "type": "fact",
+            "text": "Seraph builds at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Mira dreams in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan hides by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Mira dances by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Roric creates by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra paints within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Zane writes at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin hides inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia climbs atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin writes within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is purple."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is floating."
+        },
+        {
+            "type": "fact",
+            "text": "A wumple is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan explores in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "Pike jumps beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Wren paints inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Mira climbs near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is purple."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon jumps at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Zane dances near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Zane climbs at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan weaves within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Sila flies atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Fiora climbs by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan sculpts within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon discovers near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Sila dreams beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A morb is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia reads in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph creates past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Mira creates inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Kael writes inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn weaves by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Zane builds under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Sila sculpts beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Zane sculpts by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "A blib is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Pike discovers under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Fiora dances in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Elara paints in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Zane builds near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph hides beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Pike flies near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Roric discovers inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Pike flies beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "Pike writes inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Wren dances atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is floating."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is warm."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon creates by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin dances under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Zane weaves atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph reads in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph builds in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia hides by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph jumps inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is floating."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "Mira weaves beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph hides in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "A blib is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Sila jumps by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A morb is floating."
+        },
+        {
+            "type": "fact",
+            "text": "A morb is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Roric sculpts in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "A wumple is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is cold."
+        },
+        {
+            "type": "fact",
+            "text": "Sila dreams by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn explores by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon builds beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Sila dreams inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra discovers by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn explores at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph sculpts near the Sunken City."
+        }
+    ],
+    "Task_C": [
+        {
+            "type": "fact",
+            "text": "Mira sings atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Kael sings atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia sculpts beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Kael creates under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is cold."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Sila writes at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra climbs atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Wren climbs beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A wumple is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Pike reads beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Sila weaves at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Sila flies near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Mira dreams past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin discovers inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon weaves near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra weaves atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "A blib is floating."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is cold."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Roric explores atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Roric creates within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn discovers at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph climbs by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan flies past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Roric reads under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph discovers in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Pike explores inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Zane creates under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "Mira climbs under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn hides within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia reads beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Pike writes atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Roric hides within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin reads atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Wren dreams by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn paints inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra writes by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A dax is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph sculpts within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Wren climbs under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "Elara sings by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Pike sings inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon explores atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Zane jumps within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Elara jumps inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Elara builds atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Mira flies beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin reads in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Fiora dances by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Wren creates at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Pike reads near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn flies past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn writes in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Elara climbs near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon dances in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is cold."
+        },
+        {
+            "type": "fact",
+            "text": "Sila jumps past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Elara flies inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra creates under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon paints by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra writes atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Sila paints by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "Mira writes under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan explores by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Zane sculpts within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan dreams atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Roric builds within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin hides near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia sings in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Kael sculpts within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A blib is silent."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Roric flies by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn dances at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Roric builds beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan builds inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Mira builds atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Wren paints atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Wren creates inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Mira explores past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Zane climbs within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Sila sculpts near the Sunken City."
+        }
+    ],
+    "Task_D": [
+        {
+            "type": "fact",
+            "text": "A morb is cold."
+        },
+        {
+            "type": "fact",
+            "text": "Kael writes in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin paints within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra builds near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin dreams under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn paints at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "Roric writes at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Zane reads beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra builds under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Elara sings at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia sculpts under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Pike weaves under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn hides in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Sila dances beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia jumps in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Elara jumps under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Fiora discovers past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin builds near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin flies at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin discovers under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan hides inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Mira flies in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon climbs inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra flies inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Wren climbs in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Elara reads near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph writes at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Wren hides beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Elara writes beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon paints atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia creates within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin writes past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra sings at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Pike paints at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn discovers beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Roric climbs within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Wren builds beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Pike dances in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn weaves atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "A zorph is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Mira creates by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Sila creates inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Zane hides at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Elara writes in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is crystalline."
+        },
+        {
+            "type": "fact",
+            "text": "Roric hides at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan dances inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin creates in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Mira dances atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is heavy."
+        },
+        {
+            "type": "fact",
+            "text": "A wex is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Roric paints within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Kael writes within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Zane paints atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Wren creates near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia dances past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Mira sings within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia hides within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A morb is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn reads by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia dreams at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra flies under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan sings under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A wumple is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Kael reads near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn dreams beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A fleep is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "Zane reads by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph paints by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Wren sings within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin builds under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A wumple is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "Mira jumps atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn sings atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan sculpts at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Zane weaves within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is floating."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn sculpts at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan jumps inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin writes in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin creates atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin sings under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Zane explores atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon paints in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is cold."
+        }
+    ],
+    "Task_E": [
+        {
+            "type": "fact",
+            "text": "A squee is warm."
+        },
+        {
+            "type": "fact",
+            "text": "A plork is warm."
+        },
+        {
+            "type": "fact",
+            "text": "A krunk is purple."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin sculpts beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin sings atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph dances beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn climbs near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Fiora reads at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "A zool is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Kael paints within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "A vep is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Roric jumps by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Roric paints past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra paints past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "Roric dreams at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Elara dances beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Mira discovers at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan sculpts atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Wren sculpts beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is metallic."
+        },
+        {
+            "type": "fact",
+            "text": "Zane dreams under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is ancient."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin reads by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Wren creates within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin sculpts past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra discovers within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia explores by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Mira reads atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra hides past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Kael climbs by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "A squee is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "A morb is silent."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan hides beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Wren explores at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Pike sculpts beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Pike jumps near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph flies beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn builds within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Sila builds in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Wren builds past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Pike dances by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin dreams atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra explores within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Elara flies beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Wren discovers atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Roric jumps inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph dreams within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Elara discovers within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon explores at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Wren reads inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan creates past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Wren sings at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra dances at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin creates under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia weaves atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Kael dreams beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Fiora sculpts by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia paints past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Mira sings near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Elara writes atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin jumps by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph discovers beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Mira discovers by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia climbs at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Roric explores within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Mira writes in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Zane discovers under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Roric flies beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A flarn is tiny."
+        },
+        {
+            "type": "fact",
+            "text": "Roric creates near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "A morb is warm."
+        },
+        {
+            "type": "fact",
+            "text": "Pike creates atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Mira builds within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia writes atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Mira explores inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "A glorb is forgotten."
+        },
+        {
+            "type": "fact",
+            "text": "A snarp is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "Elara writes past the Obsidian Gate."
+        },
+        {
+            "type": "fact",
+            "text": "Vexia creates in the Crystal Caves."
+        },
+        {
+            "type": "fact",
+            "text": "Pike discovers atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Wren flies inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Jorn climbs within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Stellan sings atop the Sky Spire."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon builds inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Wren flies beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "A jix is luminous."
+        },
+        {
+            "type": "fact",
+            "text": "Corbin climbs inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Fiora paints near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Pike paints within the Azure Grotto."
+        },
+        {
+            "type": "fact",
+            "text": "Elara flies under the Whispering Tree."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon dances by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Seraph flies near the Sunken City."
+        },
+        {
+            "type": "fact",
+            "text": "Lyra jumps inside the Echoing Library."
+        },
+        {
+            "type": "fact",
+            "text": "Wren dances by the Moonlit Shore."
+        },
+        {
+            "type": "fact",
+            "text": "Wren dreams beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Gideon writes beyond the Starfall Ridge."
+        },
+        {
+            "type": "fact",
+            "text": "Pike reads at the Silent Forge."
+        },
+        {
+            "type": "fact",
+            "text": "Mira builds in the Crystal Caves."
+        }
+    ]
+}

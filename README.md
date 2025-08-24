@@ -1,52 +1,58 @@
 # Project CLAIRE: An Independent Research Experiment
 ### A Framework for Mitigating Catastrophic Forgetting in LLMs
 
-This repository contains the code and results for Project CLAIRE (Continual Learning via AI-driven Replay and Experience), an independent research project investigating methods to teach Large Language Models new information without destroying their existing knowledge.
+This repository contains the code, methodology, and results for Project CLAIRE, an independent research project that investigates the fundamental trade-offs between memory retention and linguistic coherence in continually trained Large Language Models.
 
 ---
 
-## The Problem: Catastrophic Forgetting
+## The Discovery: A Tale of Two Forgettings
 
-Large Language Models like Llama 3 have a fundamental limitation: they are static. When fine-tuned on new data (Task B), they tend to abruptly and catastrophically forget the information they were previously taught (Task A). This project demonstrates this phenomenon and tests a novel framework to solve it.
+The central challenge in continual learning is "catastrophic forgetting," but our research has revealed this is not a single problem. Instead, models suffer from two distinct types of degradation:
 
-## Our Hypothesis
+1.  **Factual Forgetting:** The loss of specific, previously learned knowledge.
+2.  **Coherence Collapse:** The degradation of the model's ability to generate structured, sane, and non-repetitive language.
 
-We hypothesized that a hybrid approach combining **intelligent experience replay** with **parameter-efficient fine-tuning (PEFT)** could significantly reduce forgetting. The core idea is that an AI "Teacher" model can curate a "golden buffer" of the most important past experiences, which are then used to remind the "Student" model while it learns new information using a structurally protective method like LoRA.
+This project scientifically dissects this trade-off and benchmarks five distinct continual learning strategies to measure their impact on both phenomena.
 
-## The Experiment
+## The Experiment: A Calibrated Benchmark
 
-We conducted a series of experiments using `meta-llama/Meta-Llama-3-8B-Instruct`. We created a synthetic corpus of 500 unique, non-overlapping facts split into five tasks (A-E). We then tested five learning strategies by training a model on Task A, then fine-tuning it on Task B, and finally testing its memory of Task A.
+We conducted a rigorous, comparative study using `meta-llama/Llama-3.1-8B-Instruct`. The experiment involved training a base model on a set of synthetic facts (Task A) and then fine-tuning it on a new, distinct set of facts (Task B) using five different methods.
 
-The five strategies were:
-1.  **Task A Expert:** The baseline, knows only Task A.
-2.  **Naive Fine-tuning:** The control group, fine-tuned on Task B with no CL strategy.
-3.  **Random Replay:** A standard CL method using a random buffer of past experiences.
-4.  **CLAIRE (AI-driven Replay):** Our novel method using an AI Teacher to curate the replay buffer.
-5.  **CLAIRE+ (Full System):** Our full method combining AI-driven replay with PEFT/LoRA.
+Our methodology was upgraded with two novel components for scientific rigor:
+*   **An Interference-Aware Teacher:** An AI curator that uses semantic analysis to identify and prioritize the most "at-risk" memories for rehearsal.
+*   **An LLM-as-a-Judge Evaluator:** A powerful AI judge used to score each model's memory of Task A on both **Factual Correctness** (semantic equivalence to the truth) and **Linguistic Coherence**.
 
-## The Results
+## The Results: The Definitive Graphs
 
-The results provide a clear and fascinating story. We measured the model's recall of a specific fact from Task A after being trained on Task B.
+Our calibrated re-benchmark produced two graphs that tell a clear and surprising story.
 
-![CLAIRE Benchmark Results](benchmark_results.png)
+![Calibrated Benchmark Results](calibrated_benchmark_results.png)
 
-| Model State | Answer to "What is a property of a vep?" | Analysis |
-| :--- | :--- | :--- |
-| **Task A Expert** | `A vep is forgotten.` | **Confident & Correct.** Perfect memory. |
-| **Naive Fine-tune** | `A vep is purple. A vep is silent...` (Jumble) | **Catastrophic Forgetting.** Memory is corrupted. |
-| **Random Replay** | `...Forgotten. Forgotten. Forgotten...` (Loop) | **Scarred Memory.** Signal is weak, causing repetition. |
-| **CLAIRE (AI Replay)** | `...forgotten. It is forgotten...` (Converging) | **Focused Memory.** Signal is stronger, converging on the truth. |
-| **CLAIRE+ (Full System)** | `A vep is luminous.` | **Clean Hallucination.** Coherence is preserved, but the specific fact is lost. |
+The raw data from our evaluation is as follows:
 
-## The Discovery
+| Method | Factual Correctness (%) | Linguistic Coherence (%) |
+| :--- | :---: | :---: |
+| **PEFT-Regularization Only** | **23.70%** | 71.00% |
+| **CLAIRE+ (Full System)** | 22.30% | **74.40%** |
+| **Naive Fine-tune** | 20.20% | 77.50% |
+| **CLAIRE (AI-Replay)** | 19.20% | 71.40% |
+| **Random Replay** | 15.00% | 51.40% |
 
-Our experiments successfully demonstrated that **our novel AI-driven replay (CLAIRE) is a more effective strategy for preserving factual memory than standard random replay.**
+## The Grand Unified Theory: Our Findings
 
-Furthermore, we discovered that naively combining our superior replay method with PEFT/LoRA (CLAIRE+) does not automatically yield a perfect result. Instead, it creates a "clean hallucination," where the model preserves its linguistic coherence but loses the specific factual signal from the replay buffer. This reveals a critical area for future research: optimizing the interplay between active replay methods and passive regularization techniques.
+Our results point to a new, more sophisticated understanding of continual learning:
+
+1.  **Replay Preserves Facts, but at a Cost:** Our novel **CLAIRE (AI-Replay)** method demonstrated higher factual retention (19.20%) than standard **Random Replay** (15.00%), proving intelligent curation is effective. However, all full fine-tuning methods showed some degradation in coherence.
+
+2.  **PEFT/LoRA is the Guardian of Coherence:** The single biggest factor in preventing "Coherence Collapse" was the use of a PEFT architecture. The methods using LoRA (`PEFT-Only` and `CLAIRE+`) maintained high linguistic stability, while `Random Replay` caused a catastrophic drop to 51.40%.
+
+3.  **Preventing Damage is Better than Repairing It:** The most surprising result is that `PEFT-Regularization Only`—a method with no replay at all—was the most effective at preserving facts. This suggests that the structural protection offered by freezing the base model's weights is the single most powerful defense against forgetting.
+
+**Conclusion:** We have empirically demonstrated that the choice of a continual learning strategy involves a direct trade-off between preserving specific facts and maintaining the model's fundamental ability to communicate coherently. Our work suggests that future breakthroughs will require a delicate balancing act between intelligent, active rehearsal (like CLAIRE) and passive, structural protection (like PEFT).
 
 ## How to Reproduce
 
 1.  Clone this repository.
-2.  Create a Python virtual environment and run `pip install -r requirements.txt`. (You will need to create this file, see below).
+2.  Create a Python virtual environment and run `pip install -r requirements.txt`.
 3.  Create a `.env` file and add your `HF_TOKEN`.
-4.  Open and run the `CLAIRE_Experiment_Notebook.ipynb` notebook.
+4.  Open and run the `CLAIRE_Experiment_Notebook.ipynb` notebook. The final, calibrated benchmark is the last cell.

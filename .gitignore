@@ -1,0 +1,15 @@
+# Ignore the Python virtual environment
+claire_env/
+
+# Ignore the secrets file
+.env
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore results and model directories (they are too large for GitHub)
+results_*/
+models/

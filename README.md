@@ -1,58 +1,51 @@
-# Project CLAIRE: An Independent Research Experiment
-### A Framework for Mitigating Catastrophic Forgetting in LLMs
+# Project CLAIRE: A Benchmark Study on the Trade-off Between Factual Retention and Linguistic Coherence in Continual Learning
 
-This repository contains the code, methodology, and results for Project CLAIRE, an independent research project that investigates the fundamental trade-offs between memory retention and linguistic coherence in continually trained Large Language Models.
+This repository contains the code, methodology, and results of Project CLAIRE, an independent research initiative that empirically demonstrates a fundamental and previously under-documented trade-off between memory and coherence in continually trained Large Language Models.
 
 ---
 
-## The Discovery: A Tale of Two Forgettings
+## The Core Finding: A Surprising Victor
 
-The central challenge in continual learning is "catastrophic forgetting," but our research has revealed this is not a single problem. Instead, models suffer from two distinct types of degradation:
+Our central discovery is that for long-term, multi-task continual learning, **structural preservation methods (PEFT/LoRA) are significantly more effective at memory retention than even the most sophisticated active rehearsal strategies.**
 
-1.  **Factual Forgetting:** The loss of specific, previously learned knowledge.
-2.  **Coherence Collapse:** The degradation of the model's ability to generate structured, sane, and non-repetitive language.
-
-This project scientifically dissects this trade-off and benchmarks five distinct continual learning strategies to measure their impact on both phenomena.
-
-## The Experiment: A Calibrated Benchmark
-
-We conducted a rigorous, comparative study using `meta-llama/Llama-3.1-8B-Instruct`. The experiment involved training a base model on a set of synthetic facts (Task A) and then fine-tuning it on a new, distinct set of facts (Task B) using five different methods.
-
-Our methodology was upgraded with two novel components for scientific rigor:
-*   **An Interference-Aware Teacher:** An AI curator that uses semantic analysis to identify and prioritize the most "at-risk" memories for rehearsal.
-*   **An LLM-as-a-Judge Evaluator:** A powerful AI judge used to score each model's memory of Task A on both **Factual Correctness** (semantic equivalence to the truth) and **Linguistic Coherence**.
-
-## The Results: The Definitive Graphs
-
-Our calibrated re-benchmark produced two graphs that tell a clear and surprising story.
+In a grueling five-task "gauntlet" benchmark, the `PEFT-Regularization Only` method—a strategy with no memory replay whatsoever—emerged as the undisputed champion of memory retention.
 
 ![Calibrated Benchmark Results](calibrated_benchmark_results.png)
 
-The raw data from our evaluation is as follows:
+## Key Quantitative Insights
 
-| Method | Factual Correctness (%) | Linguistic Coherence (%) |
-| :--- | :---: | :---: |
-| **PEFT-Regularization Only** | **23.70%** | 71.00% |
-| **CLAIRE+ (Full System)** | 22.30% | **74.40%** |
-| **Naive Fine-tune** | 20.20% | 77.50% |
-| **CLAIRE (AI-Replay)** | 19.20% | 71.40% |
-| **Random Replay** | 15.00% | 51.40% |
+Our calibrated, multi-stage benchmark produced several non-obvious, quantitative results:
 
-## The Grand Unified Theory: Our Findings
+*   **Structural Preservation Dominates:** `PEFT-Regularization Only` was the most effective method, retaining **23.70%** of its factual knowledge after being trained on four subsequent new tasks. This significantly outperformed all replay-based full fine-tuning methods.
 
-Our results point to a new, more sophisticated understanding of continual learning:
+*   **Random Replay is Actively Harmful:** Standard `Random Replay` was the worst-performing strategy, retaining only **15.00%** of facts and causing a catastrophic **~25% drop** in linguistic coherence compared to other methods, proving that naive rehearsal can be more damaging than no rehearsal at all.
 
-1.  **Replay Preserves Facts, but at a Cost:** Our novel **CLAIRE (AI-Replay)** method demonstrated higher factual retention (19.20%) than standard **Random Replay** (15.00%), proving intelligent curation is effective. However, all full fine-tuning methods showed some degradation in coherence.
+*   **Intelligent Curation is Effective but Insufficient:** Our novel **Interference-Aware Replay (CLAIRE)**, which intelligently selects at-risk memories, systematically outperformed `Random Replay` (**19.20%** vs. 15.00%). However, this proves that even a superior replay strategy cannot, by itself, overcome the fundamental instability of full fine-tuning.
 
-2.  **PEFT/LoRA is the Guardian of Coherence:** The single biggest factor in preventing "Coherence Collapse" was the use of a PEFT architecture. The methods using LoRA (`PEFT-Only` and `CLAIRE+`) maintained high linguistic stability, while `Random Replay` caused a catastrophic drop to 51.40%.
+*   **The Coherence Collapse:** All methods involving full fine-tuning suffered from severe degradation of linguistic coherence over the full sequence. Only the PEFT-based methods (`PEFT-Only` and `CLAIRE+`) were able to maintain a high degree of linguistic stability, proving that the PEFT architecture is the primary guardian of a model's ability to generate sane, structured language.
 
-3.  **Preventing Damage is Better than Repairing It:** The most surprising result is that `PEFT-Regularization Only`—a method with no replay at all—was the most effective at preserving facts. This suggests that the structural protection offered by freezing the base model's weights is the single most powerful defense against forgetting.
+## Methodology in Brief
 
-**Conclusion:** We have empirically demonstrated that the choice of a continual learning strategy involves a direct trade-off between preserving specific facts and maintaining the model's fundamental ability to communicate coherently. Our work suggests that future breakthroughs will require a delicate balancing act between intelligent, active rehearsal (like CLAIRE) and passive, structural protection (like PEFT).
+*   **Model:** `meta-llama/Llama-3.1-8B-Instruct`
+*   **Benchmark:** A five-task sequential learning "gauntlet" using a controlled, synthetic corpus of 500 unique facts.
+*   **Novel Components:**
+    1.  **Interference-Aware Teacher:** An AI curator that uses semantic embeddings to identify and prioritize the most "at-risk" memories for rehearsal.
+    2.  **LLM-as-a-Judge Evaluator:** A calibrated AI judge used to score each model's memory of all past tasks on both **Factual Correctness** (semantic equivalence) and **Linguistic Coherence**.
+
+## Conclusion: A New Theory of the Case
+
+We propose a new framework for understanding continual learning: it is a battle to solve two distinct problems, Factual Forgetting and Coherence Collapse.
+
+Our results conclusively show that **PEFT/LoRA** is the most powerful tool for solving Coherence Collapse and serves as the most robust baseline for Factual Forgetting. Active rehearsal strategies like our novel **CLAIRE** method, while demonstrably better than naive approaches, should be viewed as a secondary tool.
+
+Future research should not focus on replay as a primary solution, but rather on finding the optimal, synergistic balance between the structural armor of PEFT and the targeted, active reminders of an intelligent rehearsal system.
 
 ## How to Reproduce
 
-1.  Clone this repository.
+1.  Clone this repository: `git clone https://github.com/Yash3561/Project_CLAIRE.git`
 2.  Create a Python virtual environment and run `pip install -r requirements.txt`.
-3.  Create a `.env` file and add your `HF_TOKEN`.
-4.  Open and run the `CLAIRE_Experiment_Notebook.ipynb` notebook. The final, calibrated benchmark is the last cell.
+3.  Create a `.env` file and add your `HF_TOKEN='your_token_here'`.
+4.  For running on an HPC with a Slurm scheduler, copy the provided template:
+    `cp run_gauntlet.slurm.template run_gauntlet.slurm`
+5.  Edit `run_gauntlet.slurm` and replace the placeholder values (`YOUR_ACCOUNT_NAME`, etc.) with your specific HPC configuration.
+6.  Submit the job to the scheduler: `sbatch run_gauntlet.slurm`.

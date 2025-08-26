@@ -1,15 +1,20 @@
-# Ignore the Python virtual environment
+# Python virtual environment
 claire_env/
 
-# Ignore the secrets file
+# Secrets file
 .env
 
-# Ignore Jupyter Notebook checkpoints
+# Jupyter Notebook temporary files
 .ipynb_checkpoints/
 
-# Ignore Python cache files
+# Python cache
 __pycache__/
 
-# Ignore results and model directories (they are too large for GitHub)
+# Model checkpoints and saved models (too large for Git)
 results_*/
 models/
+
+# Slurm log files and directories (run-specific artifacts)
+*.slurm
+slurm_logs/
+slurm-*.out

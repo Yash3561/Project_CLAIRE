@@ -1,0 +1,49 @@
+#!/bin/bash
+
+# --- SLURM JOB CONFIGURATION (TEMPLATE) ---
+# This is a template file. Copy this to "run_gauntlet.slurm" and fill in
+# the placeholders with your specific HPC account details.
+
+# Job Name: Give your job a descriptive name
+#SBATCH --job-name=CLAIRE_Gauntlet
+
+# --- USER-SPECIFIC CONFIGURATION ---
+#SBATCH --account=YOUR_ACCOUNT_NAME       # <-- FILL IN
+#SBATCH --qos=YOUR_QOS_TIER               # <-- FILL IN
+#SBATCH --partition=gpu                   # Or your HPC's specific GPU partition
+
+# --- RESOURCE CONFIGURATION ---
+#SBATCH --gres=gpu:a100:1                   # Request one A100 GPU (or change as needed)
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=128GB
+#SBATCH --time=16:00:00
+
+# --- SLURM LOGGING SETUP ---
+LOG_DIR="slurm_logs"
+mkdir -p ${LOG_DIR}
+#SBATCH --output=${LOG_DIR}/run_gauntlet_%J.out
+#SBATCH --error=${LOG_DIR}/run_gauntlet_%J.err
+
+# --- EXPERIMENT SETUP ---
+echo "======================================================"
+echo "Job ID: ${SLURM_JOB_ID}"
+echo "Job started on $(hostname) at $(date)"
+echo "======================================================"
+
+# Activate your Python virtual environment
+# IMPORTANT: Use the full, absolute path to your environment's activate script.
+echo "Activating Python environment..."
+source /path/to/your/Project_CLAIRE/claire_env/bin/activate # <-- MIGHT NEED TO UPDATE
+echo "Environment activated."
+
+# --- EXPERIMENT EXECUTION ---
+echo "Starting The Perfected Gauntlet Python script..."
+# IMPORTANT: Use the full path to the Python script for reliability.
+srun python /path/to/your/Project_CLAIRE/perfected_gauntlet.py # <-- MIGHT NEED TO UPDATE
+echo "Python script finished."
+
+echo "======================================================"
+echo "Job finished at $(date)"
+echo "======================================================"
